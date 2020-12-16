@@ -1,1 +1,1 @@
-Landing page test
+Use the side bar to navigate to the correct category.
