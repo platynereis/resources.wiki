@@ -2,6 +2,6 @@ A collection of imaging resources for _P. dumerilii_. Examples include _in-situ_
 
 | Name | Description | Timeframe | Link | Publication | Notes |
 | ---- | ----------- | --------- | ---- | ----------- | ----- |
-| PlatyBrowser | A cellular EM atlas with overlaid gene expression from _in-situ_ hybridisations. | 6dpf | [Link](https://github.com/mobie/mobie-viewer-fiji#mmb-fiji) | [Publication](https://www.biorxiv.org/content/10.1101/2020.02.26.961037v1) | somehow need to link to actual sequences that were used |
+| PlatyBrowser | A cellular EM atlas with registered gene expression from _in-situ_ hybridisations. | 6dpf | [Link](https://github.com/mobie/mobie-viewer-fiji#mmb-fiji) | [Publication](https://www.biorxiv.org/content/10.1101/2020.02.26.961037v1) | somehow need to link to actual sequences that were used |
 | CATMAID | A cellular EM atlas with whole animal connectome. | 72hpf | [Link](https://catmaid.jekelylab.ex.ac.uk/) | [Publication](https://www.biorxiv.org/content/10.1101/2020.08.21.260984v2.full.pdf) | Website not up yet |
 | ProSPr48 | Gene expression from averaged _in-situ_ hybridisations. | 48hpf | (as figures) | [Publication](https://academic.oup.com/mbe/article/35/5/1047/4823215) | (central image hosting solution?) |
